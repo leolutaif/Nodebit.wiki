@@ -1,3 +1,8 @@
+Especificação de Caso de Uso:
+
+![Captura de Tela 2022-11-01 às 20 23 13](https://user-images.githubusercontent.com/100202843/199360581-5202ca72-2a5e-4b62-9c64-672ec67fa4a4.png)
+![Captura de Tela 2022-11-01 às 20 23 20](https://user-images.githubusercontent.com/100202843/199360588-f75c6c42-6d6d-4fde-98bc-dd56b3956053.png)
+
 Diagrama de classe de dominio:
 
 
