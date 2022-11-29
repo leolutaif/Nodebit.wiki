@@ -15,3 +15,14 @@ Diagrama de Caso de Uso:
 Diagrama de Sequência:
 
 ![Diagrama de Sequencia](https://user-images.githubusercontent.com/100202843/199135318-96d574c0-eed0-4c2f-a7b5-e2e32c2e2d77.png)
+
+Diagrama de Classe de Projeto:
+
+![Classe UML (4)](https://user-images.githubusercontent.com/100202843/204412741-9eab3490-14b6-4699-aaed-e8a89fbcbd6c.png)
+
+Diagrama de Sequência Detalhado(Projeto):
+
+![Diagrama de Sequencia (3)](https://user-images.githubusercontent.com/100202843/204412936-3ba69013-524f-4755-a40d-ae7b10630ece.png)
+
+
+
