@@ -20,8 +20,7 @@ Diagrama de Classe de Projeto:
 
 ![Classe UML (4)](https://user-images.githubusercontent.com/100202843/204412741-9eab3490-14b6-4699-aaed-e8a89fbcbd6c.png)
 
-Diagrama de Sequência Detalhado(Projeto):
-
+Diagrama de Sequência Detalhado(Projeto(atualizado)):
 
 ![Captura de Tela 2022-11-30 às 20 23 03](https://user-images.githubusercontent.com/100202843/204929371-d9aa8429-36eb-4066-b2ff-c18fa1c835cc.png)
 
