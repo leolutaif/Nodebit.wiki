@@ -22,7 +22,8 @@ Diagrama de Classe de Projeto:
 
 Diagrama de Sequência Detalhado(Projeto):
 
-![Diagrama de Sequencia (3)](https://user-images.githubusercontent.com/100202843/204412936-3ba69013-524f-4755-a40d-ae7b10630ece.png)
+
+![Captura de Tela 2022-11-30 às 20 23 03](https://user-images.githubusercontent.com/100202843/204929371-d9aa8429-36eb-4066-b2ff-c18fa1c835cc.png)
 
 
 
